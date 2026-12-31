@@ -26,7 +26,7 @@ const Hero = () => {
           <a href="#projects" className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium shadow-lg transition">
             View Projects
           </a>
-          <a href="public\CV_of_Fahmida_Sultana.pdf" download="Resume.pdf" className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium shadow-lg transition">
+          <a href="public/CV_of_Fahmida_Sultana.pdf" download="Resume.pdf" className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium shadow-lg transition">
             Download CV
           </a>
         </div>
