@@ -3,7 +3,7 @@ export const projectsData = [
     id: 1,
     title: "Personal Expense Tracker",
     description: "This is a simple web application to track your daily expenses. You can add, view, update, and delete your costs easily. It is built using HTML5, CSS3, and JavaScript.",
-    // image: "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?auto=format&fit=crop&w=600&q=80",
+    image: "personal_expense.png",
     technologies: ["React", "Vite"],
     // liveLink: "https://example.com",
     githubLink: "https://github.com/FahmidaMitu/Personal_Expense_Tracker-CRUD-.git"
