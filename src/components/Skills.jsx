@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Skills = () => {
-  const skillsList = ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Tailwind CSS", "Python", "Django", "Git & GitHub", "SQL & MySQL"];
+  const skillsList = ["HTML5", "CSS3", "JavaScript", "React.js", "C", "Python", "Django", "Git & GitHub", "SQL & MySQL"];
 
   return (
     <section id="skills" className="py-20 px-6 bg-gray-100">
